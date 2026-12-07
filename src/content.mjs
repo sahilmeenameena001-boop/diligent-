@@ -59,91 +59,91 @@ export const practices = [
     slug: 'criminal-law',
     title: 'Criminal Law',
     image: 'criminal',
-    short: 'Defence and prosecution across assault, theft, fraud, dowry harassment and serious offences.',
+    short: 'Defence and Prosecution across Assault, Theft, Fraud, Dowry Harassment and Serious Offences.',
     intro:
-      'Criminal law changes often, and every case carries real consequences for liberty and reputation. Our lawyers represent clients in matters involving physical assault, theft, homicide, sexual offences, extortion, dowry harassment, caste atrocities and financial fraud.',
-    points: ['Bail and anticipatory bail', 'Trial representation', 'Financial and economic offences', 'Dowry harassment matters', 'Caste atrocity proceedings', 'Appeals and revisions'],
+      'Criminal law changes often, and every case carries real consequences for liberty and reputation. Our lawyers represent clients in matters involving Physical Assault, Theft, Homicide, Sexual Offences, Extortion, Dowry Harassment, Caste Atrocities and Financial Fraud.',
+    points: ['Bail and Anticipatory Bail', 'Trial Representation', 'Financial and Economic Offences', 'Dowry Harassment Matters', 'Caste Atrocity Proceedings', 'Appeals and Revisions'],
   },
   {
     slug: 'civil-law',
     title: 'Civil Litigation',
     image: 'civil',
-    short: 'Suits, appeals and every stage of civil proceedings, from the first notice to execution.',
+    short: 'Suits, Appeals and every stage of Civil Proceedings, from the first Legal Notice to Execution.',
     intro:
-      'Our civil team handles court matters across the full range of civil disputes. We take a case from pleadings through evidence and arguments, and stay with it through appeal and execution.',
-    points: ['Civil suits and recovery', 'Injunctions and declarations', 'Appeals and revisions', 'Execution of decrees', 'Contractual disputes', 'Legal notices and replies'],
+      'Our civil team handles court matters across the full range of civil disputes. We take a case from Pleadings through Evidence and Arguments, and stay with it through Appeal and Execution.',
+    points: ['Civil Suits and Recovery', 'Injunctions and Declarations', 'Appeals and Revisions', 'Execution of Decrees', 'Contractual Disputes', 'Legal Notices and Replies'],
   },
   {
     slug: 'family-law',
     title: 'Divorce & Family',
     image: 'family',
-    short: 'Divorce, custody, maintenance, adoption and domestic violence, handled with care and discretion.',
+    short: 'Divorce, Custody, Maintenance, Adoption and Domestic Violence, handled with care and discretion.',
     intro:
-      'Family matters involve emotion as much as law. We advise on marriage, adoption, custody, marital breakdown, maintenance and alimony, and on sensitive cases of domestic violence and divorce, with confidentiality throughout.',
-    points: ['Mutual and contested divorce', 'Child custody and guardianship', 'Maintenance and alimony', 'Domestic violence', 'Adoption', 'Property settlements'],
+      'Family matters involve emotion as much as law. We advise on Marriage, Adoption, Custody, Marital Breakdown, Maintenance and Alimony, and on sensitive cases of Domestic Violence and Divorce, with confidentiality throughout.',
+    points: ['Mutual and Contested Divorce', 'Child Custody and Guardianship', 'Maintenance and Alimony', 'Domestic Violence', 'Adoption', 'Property Settlements'],
   },
   {
     slug: 'corporate-commercial',
     title: 'Corporate & Commercial',
     image: 'corporate',
-    short: 'Company formation, contracts, compliance, joint ventures and M&A for startups to established groups.',
+    short: 'Company Formation, Contracts, Compliance, Joint Ventures and M&A for startups to established groups.',
     intro:
-      'We advise businesses from startups to large corporate groups on company formation, mergers and acquisitions, joint ventures, corporate governance, compliance and contract management, so they can move forward with legal certainty.',
-    points: ['Company formation', 'Mergers and acquisitions', 'Joint ventures', 'Corporate governance', 'Regulatory compliance', 'Contract drafting and review'],
+      'We advise businesses from startups to large corporate groups on Company Formation, Mergers and Acquisitions, Joint Ventures, Corporate Governance, Compliance and Contract Management, so they can move forward with legal certainty.',
+    points: ['Company Formation', 'Mergers and Acquisitions', 'Joint Ventures', 'Corporate Governance', 'Regulatory Compliance', 'Contract Drafting and Review'],
   },
   {
     slug: 'dispute-resolution',
     title: 'Litigation & Dispute Resolution',
     image: 'courtroom',
-    short: 'Representation before courts and tribunals, with arbitration and mediation as alternatives.',
+    short: 'Representation before Courts and Tribunals, with Arbitration and Mediation as alternatives.',
     intro:
-      'Our litigation team represents clients before courts and tribunals across India in civil, criminal and commercial disputes. Where it serves the client better, we pursue arbitration and mediation as faster routes to resolution.',
-    points: ['Commercial disputes', 'Arbitration', 'Mediation', 'Tribunal proceedings', 'High Court matters', 'Supreme Court matters'],
+      'Our litigation team represents clients before courts and tribunals across India in Civil, Criminal and Commercial Disputes. Where it serves the client better, we pursue Arbitration and Mediation as faster routes to resolution.',
+    points: ['Commercial Disputes', 'Arbitration', 'Mediation', 'Tribunal Proceedings', 'High Court Matters', 'Supreme Court Matters'],
   },
   {
     slug: 'intellectual-property',
     title: 'Patents & Trademarks',
     image: 'ipr',
-    short: 'Trademark registration, patent filings, copyright protection and enforcement of IP rights.',
+    short: 'Trademark Registration, Patent Filings, Copyright Protection and Enforcement of IP Rights.',
     intro:
-      'A trademark identifies the source of your products and services; a patent protects what you invent. We help clients register, protect and enforce their trademarks, patents and copyrights.',
-    points: ['Trademark search and registration', 'Patent filings', 'Copyright protection', 'Oppositions and objections', 'Infringement actions', 'IP enforcement'],
+      'A trademark identifies the source of your products and services; a patent protects what you invent. We help clients with the Registration, Protection and Enforcement of their Trademarks, Patents and Copyrights.',
+    points: ['Trademark Search and Registration', 'Patent Filings', 'Copyright Protection', 'Oppositions and Objections', 'Infringement Actions', 'IP Enforcement'],
   },
   {
     slug: 'cyber-law',
     title: 'Cyber Law',
     image: 'cyber',
-    short: 'Disputes arising from online transactions, data, digital fraud and e-commerce.',
+    short: 'Disputes arising from Online Transactions, Data Misuse, Digital Fraud and E-commerce.',
     intro:
-      'Business has moved online, and so have its disputes. Our cyber law practice addresses online transactions, digital fraud, data misuse and other issues in this fast-changing field.',
-    points: ['Online fraud', 'E-commerce disputes', 'Data and privacy issues', 'Cyber crime complaints', 'Social media matters', 'IT Act proceedings'],
+      'Business has moved online, and so have its disputes. Our cyber law practice addresses Online Transactions, Digital Fraud, Data Misuse and other issues in this fast-changing field.',
+    points: ['Online Fraud', 'E-commerce Disputes', 'Data and Privacy Issues', 'Cyber Crime Complaints', 'Social Media Matters', 'IT Act Proceedings'],
   },
   {
     slug: 'taxation',
     title: 'Taxation',
     image: 'tax',
-    short: 'Tax and regulatory advice, monitoring and dispute support for businesses and individuals.',
+    short: 'Tax and Regulatory Advice, Monitoring and Dispute Support for businesses and individuals.',
     intro:
       'Our tax and regulatory specialists combine legal knowledge with industry understanding. We monitor tax and business developments proactively and build solutions around each client’s circumstances.',
-    points: ['Direct tax matters', 'Indirect tax and GST', 'Tax notices and assessments', 'Appeals before tax authorities', 'Regulatory compliance', 'Advisory for businesses'],
+    points: ['Direct Tax Matters', 'Indirect Tax and GST', 'Tax Notices and Assessments', 'Appeals before Tax Authorities', 'Regulatory Compliance', 'Advisory for Businesses'],
   },
   {
     slug: 'real-estate',
     title: 'Real Estate & Property',
     image: 'property',
-    short: 'Acquisitions, leases, title due diligence and property disputes.',
+    short: 'Acquisitions, Leases, Title Due Diligence and Property Disputes.',
     intro:
-      'We advise on real estate transactions, including property acquisition, lease agreements and title due diligence, and represent clients in property disputes, so that deals are legally sound and risks are kept low.',
-    points: ['Property acquisition', 'Title due diligence', 'Lease agreements', 'Property disputes', 'Partition and possession', 'Documentation and registration'],
+      'We advise on real estate transactions, including Property Acquisition, Lease Agreements and Title Due Diligence, and represent clients in Property Disputes, so that deals are legally sound and risks are kept low.',
+    points: ['Property Acquisition', 'Title Due Diligence', 'Lease Agreements', 'Property Disputes', 'Partition and Possession', 'Documentation and Registration'],
   },
   {
     slug: 'employment-law',
     title: 'Employment & Labour',
     image: 'employment',
-    short: 'Labour compliance, employment contracts, workplace disputes and terminations.',
+    short: 'Labour Compliance, Employment Contracts, Workplace Disputes and Terminations.',
     intro:
-      'We advise employers and employees on labour compliance, employment contracts, workplace disputes and termination procedures, aiming for fair relationships and full compliance with labour law.',
-    points: ['Labour law compliance', 'Employment contracts', 'Workplace disputes', 'Termination procedures', 'Policies and handbooks', 'Representation before labour forums'],
+      'We advise employers and employees on Labour Compliance, Employment Contracts, Workplace Disputes and Termination Procedures, aiming for fair relationships and full compliance with labour law.',
+    points: ['Labour Law Compliance', 'Employment Contracts', 'Workplace Disputes', 'Termination Procedures', 'Policies and Handbooks', 'Representation before Labour Forums'],
   },
 ];
 
@@ -157,7 +157,7 @@ export const whyUs = [
   { title: 'Expertise and experience', body: 'Qualified lawyers with over 50 years of combined experience across family, tax, criminal, civil and intellectual property law.' },
   { title: 'Client-centred', body: 'Your objectives set the direction. Advice is personal and practical, not one-size-fits-all.' },
   { title: 'Transparency and integrity', body: 'Clear communication, honest assessments and the highest standards of professional conduct.' },
-  { title: 'End-to-end support', body: 'From the first consultation and advisory work through to representation in court.' },
+  { title: 'End-to-end support', body: 'From the first Consultation and Advisory work through to Representation in Court.' },
 ];
 
 export const value = [
@@ -168,7 +168,7 @@ export const value = [
 
 export const testimonials = [
   { quote: 'I can’t say enough about the help Amit ji gave us to get out of a difficult situation and protect us from harassment.', name: 'Abdul J.' },
-  { quote: 'I admire the patience and clarity of thought in discussing our divorce case and in helping me with the custody of my child.', name: 'Sangeeta' },
+  { quote: 'I admire the patience and clarity of thought in discussing our Divorce case and in helping me with the Custody of my child.', name: 'Sangeeta' },
   { quote: 'Keep up the good work. The obstacles vanished and our troubles eased. Sincere thanks and good luck to all!', name: 'Vidya Patel' },
 ];
 

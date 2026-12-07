@@ -250,7 +250,7 @@ const home = page({
       ${kicker('The firm')}
       <p class="statement" data-words>A full-service law firm committed to dependable legal solutions for individuals, businesses and organisations: experienced lawyers, a wide range of expertise, and an approach that starts with the client.</p>
       <div class="intro-cols">
-        <p data-reveal>Our lawyers appear in district courts, High Courts and the Supreme Court of India, and before tribunals, arbitrators and mediators.</p>
+        <p data-reveal>Our lawyers appear in district courts, High Courts and the Supreme Court of India, and in Tribunal, Arbitration and Mediation proceedings.</p>
         <p data-reveal>We aim for quick, effective relief, and we keep you informed at every stage.</p>
       </div>
       <div data-reveal>${btn('/about/', 'About the firm', 'btn-line')}</div>
@@ -262,7 +262,7 @@ const home = page({
   <div class="container">
     <div class="section-head">
       <div>${kicker('Practice areas', true)}<h2 class="section-title light" data-split>One firm.<br><em>Ten disciplines.</em></h2></div>
-      <p class="section-note light" data-reveal>From a criminal trial to a trademark filing. Hover to open each area.</p>
+      <p class="section-note light" data-reveal>From a Criminal Trial to a Trademark Filing. Hover to open each area.</p>
     </div>
   </div>
   <div class="panels" data-panels>
@@ -408,7 +408,7 @@ const practiceIndex = page({
   title: `Practice Areas | ${site.firm}`,
   description: 'Criminal, civil, family, corporate, dispute resolution, intellectual property, cyber, tax, real estate and employment law.',
   body: `
-${pageHero({ label: 'Practice areas', title: 'Ten areas.<br><em>One team.</em>', lead: 'From advice and documentation through to representation in court: end-to-end support across the matters our clients face most.', image: 'courtroom', crumbs: [{ label: 'Practice areas' }] })}
+${pageHero({ label: 'Practice areas', title: 'Ten areas.<br><em>One team.</em>', lead: 'From Advice and Documentation through to Representation in Court: end-to-end support across the matters our clients face most.', image: 'courtroom', crumbs: [{ label: 'Practice areas' }] })}
 <section class="pcards-section">
   <div class="container pcards">
     ${practices
