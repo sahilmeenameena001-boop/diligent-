@@ -173,8 +173,6 @@ html.transitioning .ledger-mark { opacity: 1; }
 .badge-ring text { fill: currentColor; font: 600 11.5px var(--sans); letter-spacing: 0.24em; text-transform: uppercase; }
 .badge-mark { position: absolute; inset: 31%; display: block; cursor: pointer; }
 .badge-mark .mark { width: 100%; height: 100%; }
-.hero-hint { position: absolute; right: var(--gutter); bottom: 1.2rem; margin: 0; font: 600 0.62rem/1 var(--sans); letter-spacing: 0.24em; text-transform: uppercase; color: rgba(244, 239, 228, 0.45); }
-@media (hover: none) { .hero-hint { display: none; } }
 
 /* Split text helpers */
 .line-mask { overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }

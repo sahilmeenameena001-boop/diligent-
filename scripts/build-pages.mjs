@@ -224,7 +224,6 @@ const home = page({
     <div class="hero-foot">
       <p class="hero-lead" data-hero-item>Established in ${site.founded} and led by ${site.lead}, we represent individuals and businesses before district courts, High Courts and the Supreme Court of India.</p>
       <div class="hero-actions" data-hero-item>
-        ${btn('/contact/', 'Book a consultation')}
         <a class="text-link light" href="/practice-areas/"><span>Our practice</span>${arrow}</a>
       </div>
     </div>
@@ -233,7 +232,6 @@ const home = page({
     <svg class="badge-ring" viewBox="0 0 200 200"><defs><path id="bp" d="M100 100 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0"/></defs><text><textPath href="#bp">Delhi · Gurugram · Bengaluru · Est. ${site.founded} · </textPath></text></svg>
     <span class="badge-mark" data-logo>${mark()}</span>
   </div>
-  <p class="hero-hint" aria-hidden="true">Move to read the Preamble</p>
 </section>
 
 <section class="ticker" aria-label="Forums">
