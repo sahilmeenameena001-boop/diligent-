@@ -22,5 +22,65 @@
   "license": "CC BY-SA 4.0",
   "artist": "DeepanjanGhosh",
   "page": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha_LE.jpg"
+ },
+ "practice-criminal": {
+  "title": "File:Patrick-hendry-1150989 Crow in barbed wire.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Patrick Hendry",
+  "page": "https://commons.wikimedia.org/wiki/File:Patrick-hendry-1150989_Crow_in_barbed_wire.jpg"
+ },
+ "practice-civil": {
+  "title": "File:Writing with a fountain pen (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Aaron Burden aaronburden",
+  "page": "https://commons.wikimedia.org/wiki/File:Writing_with_a_fountain_pen_(Unsplash).jpg"
+ },
+ "practice-family": {
+  "title": "File:Hand in hand with dad (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Liane Metzler liane",
+  "page": "https://commons.wikimedia.org/wiki/File:Hand_in_hand_with_dad_(Unsplash).jpg"
+ },
+ "practice-corporate": {
+  "title": "File:Warm light in office building (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Davide Cantelli cant89",
+  "page": "https://commons.wikimedia.org/wiki/File:Warm_light_in_office_building_(Unsplash).jpg"
+ },
+ "practice-dispute": {
+  "title": "File:Chess pieces child (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Michał Parzuchowski mparzuchowski",
+  "page": "https://commons.wikimedia.org/wiki/File:Chess_pieces_child_(Unsplash).jpg"
+ },
+ "practice-ipr": {
+  "title": "File:Johannes Plenio 2017-05-20 (Unsplash fmTde1Fe23A).jpg",
+  "license": "CC0",
+  "artist": "Johannes Plenio jplenio",
+  "page": "https://commons.wikimedia.org/wiki/File:Johannes_Plenio_2017-05-20_(Unsplash_fmTde1Fe23A).jpg"
+ },
+ "practice-cyber": {
+  "title": "File:Colorful lines of code (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Ilya Pavlov ilyapavlov",
+  "page": "https://commons.wikimedia.org/wiki/File:Colorful_lines_of_code_(Unsplash).jpg"
+ },
+ "practice-tax": {
+  "title": "File:Desktop with laptop and calculator (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "AnonymousUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg"
+ },
+ "practice-property": {
+  "title": "File:Two bicycles near a house (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Christopher Harris chrisrossharris",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_bicycles_near_a_house_(Unsplash).jpg"
+ },
+ "practice-employment": {
+  "title": "File:At a Building site (Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Clem Onojeghuo clemono2",
+  "page": "https://commons.wikimedia.org/wiki/File:At_a_Building_site_(Unsplash).jpg"
  }
 }

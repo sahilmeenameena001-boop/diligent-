@@ -94,7 +94,7 @@ export const practices = [
   {
     slug: 'dispute-resolution',
     title: 'Litigation & Dispute Resolution',
-    image: 'courtroom',
+    image: 'dispute',
     short: 'Representation before Courts and Tribunals, with Arbitration and Mediation as alternatives.',
     intro:
       'Our litigation team represents clients before courts and tribunals across India in Civil, Criminal and Commercial Disputes. Where it serves the client better, we pursue Arbitration and Mediation as faster routes to resolution.',
@@ -178,4 +178,6 @@ export const disclaimer =
 export const credits = [
   'The Constitution of India (calligraphic edition), Preamble page: Constituent Assembly of India, via Wikimedia Commons.',
   'Supreme Court of India photograph by Subhashish Panigrahi, CC BY-SA 4.0, via Wikimedia Commons.',
+  'Criminal Law photograph (crow on barbed wire) by Patrick Hendry, CC BY-SA 4.0, via Wikimedia Commons; cropped and toned, shared under the same licence.',
+  'Other practice area photographs: public-domain (CC0) works via Wikimedia Commons, cropped and toned.',
 ];
