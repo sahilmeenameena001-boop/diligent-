@@ -31,7 +31,8 @@ const kicker = (t, light = false) => `<p class="kicker${light ? ' kicker-light' 
 const logo = () => `
   <a class="logo" href="/" data-logo aria-label="${site.firm}, home">
     ${mark('logo-mark')}
-    <span class="logo-text"><span class="logo-name" data-wordmark>${site.firm}</span><span class="logo-sub">Advocates · Est. ${site.founded}</span></span>
+    <span class="logo-rule" aria-hidden="true"></span>
+    <span class="logo-text"><span class="logo-name" data-wordmark>${site.firm}</span></span>
   </a>`;
 
 const header = (path) => `

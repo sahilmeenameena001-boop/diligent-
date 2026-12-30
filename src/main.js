@@ -61,8 +61,6 @@ function runLoader() {
   if (!loader || !html.classList.contains('first-visit')) return Promise.resolve();
   return new Promise((resolve) => {
     lenis?.stop();
-    const year = { v: 1999 };
-    const yEl = $('[data-loader-year]', loader);
     const tl = gsap.timeline({
       onComplete: () => {
         loader.remove();
@@ -76,7 +74,6 @@ function runLoader() {
       .to('.loader-stroke', { opacity: 0, duration: 0.4 }, 1.4)
       .from('.loader-name', { yPercent: 100, autoAlpha: 0, duration: 0.8, ease: 'expo.out' }, 0.4)
       .from('.loader-year', { autoAlpha: 0, duration: 0.6 }, 0.6)
-      .to(year, { v: new Date().getFullYear(), duration: 1.4, ease: 'power2.inOut', onUpdate: () => (yEl.textContent = Math.round(year.v)) }, 0.6)
       .to('.loader-fill', { morphSVG: NIB, duration: 0.7, ease: 'expo.inOut' }, 2.1)
       .to('.loader-fill', { morphSVG: MONO, duration: 0.7, ease: 'expo.inOut' }, 2.8)
       .to('[data-loader-line]', { scaleX: 1, duration: 0.7, ease: 'expo.inOut' }, 3.0)
